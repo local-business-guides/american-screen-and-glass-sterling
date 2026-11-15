@@ -26,6 +26,9 @@
 - [Glass & mirror shop Sterling for custom home glass](https://local-business-guides.github.io/american-screen-and-glass-sterling/glass-mirror-shop-sterling/): Find custom mirrors, tabletops and practical glass help at a Glass & mirror shop Sterling homeowners can call. Contact American Screen & Glass today.
 - [Glass repair service Sterling for home window issues](https://local-business-guides.github.io/american-screen-and-glass-sterling/glass-repair-service-sterling/): For a Glass repair service Sterling residents can turn to for window and insulated glass problems, ask American Screen & Glass what to do next. Call today.
 
+## Newsroom
+- [Sterling Residents Get a New Window Glass Replacement Guide](https://local-business-guides.github.io/american-screen-and-glass-sterling/news/2026-11-15-sterling-residents-get-a-new-window-glass/): American Screen & Glass has published a guide to window glass replacement in Sterling, with companion video, podcast and audio content. (2026-11-15)
+
 ## Pages
 - [Window Glass Replacement in Sterling, Virginia](https://local-business-guides.github.io/american-screen-and-glass-sterling/): Get help with glass and screen needs from a Sterling team serving homes and businesses across Northern Virginia. Call +1703-471-4500.
 - [About American Screen & Glass](https://local-business-guides.github.io/american-screen-and-glass-sterling/about/): About American Screen & Glass, Sterling.
@@ -33,4 +36,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/american-screen-and-glass-sterling/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/american-screen-and-glass-sterling/news/rss.xml)
 - [Main resource site](https://american-screen-glass-sterling.localwebsites.chatgpt.site)

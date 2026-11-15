@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/american-screen-and-glass-sterling/sitemap.xml
+Sitemap: https://local-business-guides.github.io/american-screen-and-glass-sterling/news-sitemap.xml
